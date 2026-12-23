@@ -546,8 +546,6 @@ Implement Markdown and JSON report generation.
 ### Phase 6
 Polish README, example workflow, and output quality.
 
-The coding agent should complete phases in this order.
-
 Do not start with a broad architecture-generalization pass.
 
 ---
